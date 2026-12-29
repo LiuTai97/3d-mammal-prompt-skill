@@ -28,7 +28,7 @@
 
 ```bash
 # Claude Code
-git clone https://github.com/<你的用户名>/3d-mammal-prompt-skill.git ~/.claude/skills/3d-mammal-prompt-skill
+git clone https://github.com/LiuTai97/3d-mammal-prompt-skill.git ~/.claude/skills/3d-mammal-prompt-skill
 ```
 
 或在支持 Agent Skills 的工具里，直接把 `SKILL.md` 作为系统提示词/技能加载。
